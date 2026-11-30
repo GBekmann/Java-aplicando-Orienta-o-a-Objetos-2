@@ -1,4 +1,4 @@
-package br.com.alura.estudoInterface.exercicio3;
+package br.com.alura.exerciciosinterface.exercicio3;
 
 public interface Tabuada {
 
