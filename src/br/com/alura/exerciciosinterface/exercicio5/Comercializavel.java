@@ -1,20 +1,20 @@
 package br.com.alura.exerciciosinterface.exercicio5;
 
-public class Produto5 implements Calculavel{
+public class Comercializavel implements Calculavel{
     private String nomeProduto;
     private double precoOriginal; //Preço original é atributo da superclasse para acesso da interface e possíveis manipulações e leituras com o valor.
     private double porcentagemTaxa; //Porcentagem Taxa é um atributo da Superclasse. a interface acessa essa porcentagem para os calculos
     private double valorPorcentagemCalculado;
 
     //CONSTRUCTORS
-    public Produto5() {
+    public Comercializavel() {
     }
 
-    public Produto5(String nomeProduto) {
+    public Comercializavel(String nomeProduto) {
         this.nomeProduto = nomeProduto;
     }
 
-    public Produto5(String nomeProduto, double precoOriginal, double porcentagemTaxa) {
+    public Comercializavel(String nomeProduto, double precoOriginal, double porcentagemTaxa) {
         this.nomeProduto = nomeProduto;
         this.precoOriginal = precoOriginal;
         this.porcentagemTaxa = porcentagemTaxa;

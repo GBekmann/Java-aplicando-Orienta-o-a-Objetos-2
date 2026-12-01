@@ -1,6 +1,6 @@
 package br.com.alura.exerciciosinterface.exercicio5;
 
-public class ProdutoFisico extends Produto5 {
+public class ProdutoFisico extends Comercializavel {
     private String fabricante;
     private String nicho;
 

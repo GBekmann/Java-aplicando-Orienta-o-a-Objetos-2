@@ -6,7 +6,6 @@ import br.com.alura.exerciciosinterface.exercicio5.*;
 import br.com.alura.exerciciosinterface.exercicio6.*;
 
 
-
 public class Main {
     public static void main(String[] args) {
 
@@ -128,7 +127,7 @@ public class Main {
 
 
         //Polimorfismo, chamei um produto ProdutoFisico
-        Produto5 brinquedoMattel = new ProdutoFisico("Brinquedo Max Steel", 59,10, "Mattel", "Brinquedos Infantis");
+        Comercializavel brinquedoMattel = new ProdutoFisico("Brinquedo Max Steel", 59,10, "Mattel", "Brinquedos Infantis");
         brinquedoMattel.imprimirInformacoesProduto();
 
         System.out.println("\n\n");
@@ -154,10 +153,24 @@ public class Main {
             Cada classe deve possuir sua própria lógica de cálculo de preço.
         */
 
-        Produto5 produto = new Produto5();
+        System.out.println("\n\n\n Imprimindo resultados exercicio 6 para teste \n");
 
-        Servico servico = new Servico();
+        Produto produtoTeste = new Produto();
+        produtoTeste.setNomeProduto("Teclado gamer");
+        produtoTeste.setNichoProduto("Periféricos computador");
+        produtoTeste.calcularPrecoTotal(FormaPagamento.DINHEIRO, 325, 1);
+        produtoTeste.imprimirInformacoes();
 
+        System.out.println("\n SE 6 QUANTIDADES\n");
+        produtoTeste.calcularPrecoTotal(FormaPagamento.DINHEIRO, 325, 6);
+        produtoTeste.imprimirInformacoes();
 
+        System.out.println("\n\n");
+
+        Servico servicoTeste = new Servico();
+        servicoTeste.setNomeServico("Formatação e higienização");
+        servicoTeste.setNichoServico("Manutenção de eletrônico");
+        servicoTeste.calcularPrecoTotal(FormaPagamento.DINHEIRO, 182, 3);
+        servicoTeste.imprimirInformacoes();
     }
 }

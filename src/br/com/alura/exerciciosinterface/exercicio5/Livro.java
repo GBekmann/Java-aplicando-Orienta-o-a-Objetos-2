@@ -1,6 +1,6 @@
 package br.com.alura.exerciciosinterface.exercicio5;
 
-public class Livro extends Produto5 {
+public class Livro extends Comercializavel {
     private int numeroPaginas;
     private String autor;
 
